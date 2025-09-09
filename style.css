@@ -1,0 +1,42 @@
+body{
+    background-color: rgb(234, 184, 21);
+    font-family: 'Roboto' ,sans-serif;
+}
+main{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 336px;
+    padding:20px;
+    border:box-sizing;
+    background-color: white;  
+    border-radius: 10px;
+    border-width: 1px 5px 5px 1px;
+    border-style:  solid;
+    border-color: black;
+}
+.paragraph{
+    background-color:rgb(234, 184, 21);
+    width: fit-content;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight:900;
+}
+h2{
+    color: rgb(176, 176, 5);
+    cursor:pointer;
+}
+.p2{
+    color: gray
+}
+.avatar{
+    display: flex;
+    gap: 10px;
+    align-items: center;   
+}
+.avatar>p{
+    font-weight:900;
+}
